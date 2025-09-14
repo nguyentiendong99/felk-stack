@@ -1,0 +1,6 @@
+logging:
+  config: classpath:log4j2-spring.xml
+  file:
+    path: applog/micro
+server:
+  port: 8188
